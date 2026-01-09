@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: stg_CDC_Data
+    schema: CDC_Data
+    tables:
+      - name: candidate_DavidHelmken_mental_health

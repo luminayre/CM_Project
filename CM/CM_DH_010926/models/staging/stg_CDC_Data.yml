@@ -1,0 +1,17 @@
+models:
+ - name: stg_CDC_Data
+   columns:
+     - name: FIGURE
+       tests: [not_null]
+     - name: SETTING
+       tests: [not_null]
+     - name: INDICATOR
+       tests: [not_null]
+     - name: GROUP
+       tests: [not_null]
+     - name: TIME
+       tests: [not_null]
+     - name: MEASURE
+       tests:
+         - accepted_values:
+             values: ["Percent", "Rate", "Count"]

@@ -1,0 +1,138 @@
+[0m01:20:24.864251 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224E9D31CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224ECF59FA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224ECF598B0>]}
+
+
+============================== 01:20:24.866596 | c6f16431-3bf7-442d-a7a5-e7d5aa6a510c ==============================
+[0m01:20:24.866596 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m01:20:24.866596 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'fail_fast': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'invocation_command': 'dbt init CM-DH', 'version_check': 'True', 'empty': 'None', 'printer_width': '80', 'quiet': 'False', 'log_path': 'logs', 'target_path': 'None', 'warn_error': 'None', 'write_json': 'True', 'introspect': 'True', 'partial_parse': 'True', 'log_format': 'default', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\dphel\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m01:20:24.877106 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\dphel\.dbt
+[0m01:21:27.556033 [debug] [MainThread]: Starter project path: G:\Python\Projects\CM\venv\lib\site-packages\dbt\include\starter_project
+[0m01:21:27.563131 [info ] [MainThread]: 
+Your new dbt project "CM_DH_010926" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m01:21:27.564133 [info ] [MainThread]: Setting up your profile.
+[0m01:36:43.556844 [error] [MainThread]: Encountered an error:
+while scanning for the next token
+found character '\t' that cannot start any token
+  in "C:\Users\dphel\.dbt\profiles.yml", line 2, column 1
+[0m01:36:43.558843 [error] [MainThread]: Traceback (most recent call last):
+  File "G:\Python\Projects\CM\venv\lib\site-packages\dbt\cli\requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+  File "G:\Python\Projects\CM\venv\lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+  File "G:\Python\Projects\CM\venv\lib\site-packages\dbt\cli\main.py", line 483, in init
+    results = task.run()
+  File "G:\Python\Projects\CM\venv\lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "G:\Python\Projects\CM\venv\lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "G:\Python\Projects\CM\venv\lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "G:\Python\Projects\CM\venv\lib\site-packages\dbt\task\init.py", line 166, in create_profile_from_profile_template
+    self.write_profile(profile, profile_name)
+  File "G:\Python\Projects\CM\venv\lib\site-packages\dbt\task\init.py", line 152, in write_profile
+    profiles = yaml.safe_load(f) or {}
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\__init__.py", line 125, in safe_load
+    return load(stream, SafeLoader)
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\__init__.py", line 81, in load
+    return loader.get_single_data()
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\constructor.py", line 49, in get_single_data
+    node = self.get_single_node()
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\composer.py", line 36, in get_single_node
+    document = self.compose_document()
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\composer.py", line 55, in compose_document
+    node = self.compose_node(None, None)
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\composer.py", line 84, in compose_node
+    node = self.compose_mapping_node(anchor)
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\composer.py", line 133, in compose_mapping_node
+    item_value = self.compose_node(node, item_key)
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\composer.py", line 64, in compose_node
+    if self.check_event(AliasEvent):
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\parser.py", line 98, in check_event
+    self.current_event = self.state()
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\parser.py", line 449, in parse_block_mapping_value
+    if not self.check_token(KeyToken, ValueToken, BlockEndToken):
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\scanner.py", line 116, in check_token
+    self.fetch_more_tokens()
+  File "G:\Python\Projects\CM\venv\lib\site-packages\yaml\scanner.py", line 258, in fetch_more_tokens
+    raise ScannerError("while scanning for the next token", None,
+yaml.scanner.ScannerError: while scanning for the next token
+found character '\t' that cannot start any token
+  in "C:\Users\dphel\.dbt\profiles.yml", line 2, column 1
+
+[0m01:36:43.560847 [debug] [MainThread]: Command `dbt init` failed at 01:36:43.560847 after 978.74 seconds
+[0m01:36:43.560847 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224E9D31CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224977205E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000224ECF4CCA0>]}
+[0m01:36:43.560847 [debug] [MainThread]: Flushing usage events
+[0m01:36:43.722651 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m01:38:52.464426 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000181E2383BE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000181E4634370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000181E4634190>]}
+
+
+============================== 01:38:52.466550 | 639ad585-e6ad-4cf0-9da3-44a44473d9b0 ==============================
+[0m01:38:52.466550 [info ] [MainThread]: Running with dbt=1.11.0-b3
+[0m01:38:52.467550 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'debug': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'invocation_command': 'dbt debug', 'target_path': 'None', 'version_check': 'True', 'empty': 'None', 'printer_width': '80', 'quiet': 'False', 'log_path': 'logs', 'partial_parse': 'True', 'warn_error': 'None', 'write_json': 'True', 'introspect': 'True', 'log_format': 'default', 'no_print': 'None', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\dphel\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m01:38:52.475657 [info ] [MainThread]: dbt version: 1.11.0-b3
+[0m01:38:52.475657 [info ] [MainThread]: python version: 3.9.13
+[0m01:38:52.476657 [info ] [MainThread]: python path: G:\Python\Projects\CM\venv\Scripts\python.exe
+[0m01:38:52.476657 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m01:38:53.946890 [info ] [MainThread]: Using profiles dir at C:\Users\dphel\.dbt
+[0m01:38:53.946890 [info ] [MainThread]: Using profiles.yml file at C:\Users\dphel\.dbt\profiles.yml
+[0m01:38:53.947891 [info ] [MainThread]: Using dbt_project.yml file at G:\Python\Projects\CM\dbt_project.yml
+[0m01:38:53.947891 [info ] [MainThread]: adapter type: bigquery
+[0m01:38:53.948890 [info ] [MainThread]: adapter version: 1.10.2
+[0m01:38:53.948890 [info ] [MainThread]: Configuration:
+[0m01:38:53.948890 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m01:38:53.949891 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m01:38:53.949891 [info ] [MainThread]: Required dependencies:
+[0m01:38:53.949891 [debug] [MainThread]: Executing "git --help"
+[0m01:38:53.952392 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m01:38:53.953398 [info ] [MainThread]: Connection:
+[0m01:38:53.953398 [info ] [MainThread]:   method: service-account
+[0m01:38:53.953398 [info ] [MainThread]:   database: credible-mind-483720
+[0m01:38:53.954398 [info ] [MainThread]:   execution_project: credible-mind-483720
+[0m01:38:53.954398 [info ] [MainThread]:   schema: candidate_DavidHelmken_mental_health
+[0m01:38:53.955398 [info ] [MainThread]:   location: US
+[0m01:38:53.955398 [info ] [MainThread]:   priority: None
+[0m01:38:53.955398 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m01:38:53.955398 [info ] [MainThread]:   impersonate_service_account: None
+[0m01:38:53.956397 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m01:38:53.956397 [info ] [MainThread]:   job_retries: 1
+[0m01:38:53.956397 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m01:38:53.957397 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m01:38:53.957397 [info ] [MainThread]:   timeout_seconds: 300
+[0m01:38:53.957397 [info ] [MainThread]:   client_id: None
+[0m01:38:53.957397 [info ] [MainThread]:   token_uri: None
+[0m01:38:53.958397 [info ] [MainThread]:   compute_region: None
+[0m01:38:53.958397 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m01:38:53.958397 [info ] [MainThread]:   gcs_bucket: None
+[0m01:38:53.959397 [info ] [MainThread]:   dataproc_batch: None
+[0m01:38:53.959397 [info ] [MainThread]: Registered adapter: bigquery=1.10.2
+[0m01:38:54.270727 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m01:38:54.270727 [debug] [MainThread]: On debug: select 1 as id
+[0m01:38:54.270727 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m01:38:55.355974 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=credible-mind-483720&j=bq:US:962c4639-aa84-4cdb-bb26-cb57d4d51acb&page=queryresults
+[0m01:38:55.805647 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m01:38:55.805647 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m01:38:55.806648 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <G:\Python\Projects\CM\dbt_project.yml> not found
+
+[0m01:38:55.806648 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m01:38:55.807649 [debug] [MainThread]: Command `dbt debug` failed at 01:38:55.807649 after 3.40 seconds
+[0m01:38:55.807649 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m01:38:55.808652 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000181E2383BE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000181E461A220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001818F741B50>]}
+[0m01:38:55.808652 [debug] [MainThread]: Flushing usage events
+[0m01:38:55.981493 [debug] [MainThread]: An error was encountered while trying to flush usage events
