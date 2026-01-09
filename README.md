@@ -30,3 +30,57 @@ This project was entirely developed and maintained by myself, David Helmken, usi
 
 
 
+
+
+AI USAGE
+
+
+
+Did you use AI? If yes, which tool(s)? 
+
+Google AI Overview yielded the following query in response to a search about regular expressions to take the input string value and always return a numeric value, a hanging comma in the value set was causing an issue in the dashboard layer. 		 CAST(REGEXP\_REPLACE(VALUE, ",", "") AS NUMBER) 
+
+&nbsp;
+
+
+
+What did you use it for? (debugging, query optimization, dbt scaffolding, etc.) 
+
+Mitigating the data type discrepancies in the value column of the data set, which contained both count (e.g. 37,216) and percent measures contained as strings.  
+
+&nbsp;
+
+
+
+What worked well / what didn’t? 
+
+It worked smoothly. 
+
+&nbsp;
+
+
+
+How did you validate correctness? 
+
+Comparing the values in the chart output against the values contained in the data set.
+
+
+
+
+
+Time Spent
+
+Ingestion: 1.5hr
+
+&nbsp;     dbt: 2.5hr
+
+&nbsp;      BI: 1hr
+
+&nbsp;  README: 30m
+
+
+
+The time spent exceeded the 5 hour mark as a result of documentation searching for dbt, and attempting to troubleshoot the process to achieve the desired quality checks. There was some additional time spent attempting to understand and compile the data set, which ended up being less structured than initially expected.
+
+
+
